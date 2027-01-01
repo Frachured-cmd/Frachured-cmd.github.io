@@ -1,7 +1,42 @@
-remote_theme: LeNPaul/Millennial
+# Site identity
 title: Frachured Blog
-description: A personal blog capturing year to year, month to month, and goals and all in between.
+tagline: Devlogs, 3D & Godot notes, and technical write-ups
+description: A personal devlog capturing Godot 4 prototyping, Blender character work, IT studies, and projects in between.
+author:
+  name: Zackari Martin
+  email: ""
+
+# Hosting (root domain)
+url: "https://frachured-cmd.github.io"
+baseurl: ""
+
+# Theme & plugins (matches your Gemfile)
+remote_theme: LeNPaul/Millennial
 plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+
+# Pagination (keeps home/blog pages aligned with Millennial's expected keys)
+paginate: 5
+paginate_path: "/page:num/"
+
+# Build & Markdown settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+
+# Navigation (replaces Millennial's default links)
+navigation:
+  - title: Blogs
+    url: /
+
+# Social links (leave blank or remove icons you don't want in the header/footer)
+social:
+  - title: github
+    url: https://github.com/Frachured-cmd
+  - title: twitter
+    url: https://x.com/_Fract_
