@@ -3,3 +3,5 @@ title: Frachured Blog
 description: A personal blog capturing year to year, month to month, and goals and all in between.
 plugins:
   - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
